@@ -1,0 +1,35 @@
+[
+    {
+        "name": "Cloudflare DNS",
+        "type": "tcp",
+        "host": "1.1.1.1",
+        "port": 53,
+        "enabled": true
+    },
+    {
+        "name": "Google HTTPS",
+        "type": "http",
+        "url": "https://google.com",
+        "enabled": true
+    },
+    {
+        "name": "Local Router",
+        "type": "tcp",
+        "host": "192.168.1.1",
+        "port": 80,
+        "enabled": true
+    },
+    {
+        "name": "Broken URL Test",
+        "type": "http",
+        "url": "https://google.com/this-page-does-not-exist",
+        "enabled": false
+    },
+    {
+        "name": "Home NAS SSH",
+        "type": "tcp",
+        "host": "100.x.x.x",
+        "port": 22,
+        "enabled": false
+    }
+]

@@ -1,0 +1,7 @@
+# Runtime data and local state
+logs/
+state.json
+
+# Python cache
+__pycache__/
+*.pyc
